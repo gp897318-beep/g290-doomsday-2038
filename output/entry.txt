@@ -1,1 +1,0 @@
-January 19, 2038, 03:14:07 UTC: the world ends when the 32-bit clock runs out and every computer agrees it is 1901 again, so the planet politely reboots without us.
